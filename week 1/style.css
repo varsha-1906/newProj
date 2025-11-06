@@ -1,0 +1,4 @@
+body { text-align:center; font-family:sans-serif; background:#f2f2f2; }
+input, button { margin:5px; padding:6px; }
+nav a { margin:5px; color:blue; text-decoration:none; }
+h1,h2 { color:#333; }

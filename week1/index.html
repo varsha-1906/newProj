@@ -1,0 +1,77 @@
+ <!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopGrid - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand" onclick="window.location='index.html'">ShopGrid</div>
+    <nav>
+      <button class="btn" onclick="window.location='login.html'">Login</button>
+      <button class="btn" onclick="window.location='register.html'">Register</button>
+      <button class="btn" onclick="showCart()">Cart (<span id="cartCount">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="catalogPage">
+      <div class="catalog-intro">
+        <h1>Featured Products</h1>
+        <p>Responsive grid using CSS Grid.</p>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section id="cartPage" style="display:none;">
+      <h1>Your Cart</h1>
+      <div id="cartItems"></div>
+      <div class="cart-summary">
+        <div>Subtotal: ₹<span id="cartTotal">0</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 ShopGrid — Built with CSS Grid & Flexbox</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>  -->
+
+<!DOCTYPE html>
+ <html>
+ <head>
+ <title>Shopping Cart</title>
+ <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+     <header>
+        <nav>
+        <ul>
+        <li><a href="index.html">Catalog </a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+        </ul>
+        </nav>
+        </header>
+        <main>
+        <section class="catalog">
+        <!-- Products will be dynamically generated here -->
+        </section>
+        <aside class="cart">
+        <h2>Shopping Cart</h2>
+        <div class="cart-items">
+        <!-- Cart items will be displayed here -->
+        </div>
+        <div class="cart-summary">
+        <p>Total: $<span id="totalAmount">0.00</span></p>
+        <button onclick="checkout()">Checkout</button>
+        </div>
+        </aside>
+        </main>
+        <script src="script.js"></script>
+        </body>
+        </html>
+
